@@ -1,4 +1,4 @@
-<p align="center"><img src="img/banner.png" alt="MKLovecraft: programas para fotos, videos y GIF · apps for photos, videos and GIFs"></p>
+<p align="center"><img src="img/portada.png" alt="MKLovecraft: programas para fotos, videos y GIF · apps for photos, videos and GIFs"></p>
 
 Hago programas para ver, cortar, achicar y guardar fotos, videos y GIF. Casi todos están en español y en inglés.
 
