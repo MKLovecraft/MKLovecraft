@@ -38,7 +38,7 @@ Optimizador de GIF: elegís el peso máximo y busca la mejor calidad que entra.<
 <h3><a href="https://github.com/MKLovecraft/ig-archivo">IG Archivo</a></h3>
 Script para descargar fotos, reels, historias y perfiles completos de Instagram en máxima calidad.<br>
 <i>Userscript to download Instagram photos, reels, stories and whole profiles in the highest quality.</i><br><br>
-<code>Tampermonkey</code> · <a href="https://raw.githubusercontent.com/MKLovecraft/ig-archivo/main/ig-archivo.user.js"><b>Instalar · Install</b></a>
+<code>Tampermonkey</code> · <a href="https://raw.githubusercontent.com/MKLovecraft/ig-archivo/main/ig-archivo.user.js"><b>Instalar · Install</b></a> · <a href="https://greasyfork.org/en/scripts/612683-ig-archivo-perfiles-completos-en-m%C3%A1xima-calidad">Greasy Fork</a>
 </td>
 </tr>
 <tr>
