@@ -33,6 +33,15 @@ Optimizador de GIF: elegís el peso máximo y busca la mejor calidad que entra.<
 </td>
 </tr>
 <tr>
+<td align="center"><a href="https://github.com/MKLovecraft/Noreneko"><img src="img/noreneko.png" width="64" alt="Noreneko"></a></td>
+<td>
+<h3><a href="https://github.com/MKLovecraft/Noreneko">Noreneko ノレネコ</a></h3>
+Arma los GIF para los expositores de tu perfil de Steam a partir de un video o de imágenes.<br>
+<i>Turns a video or images into the GIFs for your Steam profile showcases.</i><br><br>
+<code>Windows</code> · <a href="https://github.com/MKLovecraft/Noreneko/releases/latest"><b>Descargar · Download</b></a>
+</td>
+</tr>
+<tr>
 <td align="center"><a href="https://github.com/MKLovecraft/ig-archivo"><img src="img/ig-archivo.png" width="64" alt="IG Archivo"></a></td>
 <td>
 <h3><a href="https://github.com/MKLovecraft/ig-archivo">IG Archivo</a></h3>
