@@ -1,8 +1,8 @@
 <p align="center"><img src="img/banner.png" alt="MKLovecraft: programas para fotos, videos y GIF · apps for photos, videos and GIFs"></p>
 
-Hago programas para ver, cortar, achicar y guardar fotos, videos y GIF. Todos están en español y en inglés.
+Hago programas para ver, cortar, achicar y guardar fotos, videos y GIF. Casi todos están en español y en inglés.
 
-I make apps to view, trim, shrink and save photos, videos and GIFs. All of them are in Spanish and English.
+I make apps to view, trim, shrink and save photos, videos and GIFs. Almost all of them are in Spanish and English.
 
 <table>
 <tr>
@@ -39,6 +39,24 @@ Optimizador de GIF: elegís el peso máximo y busca la mejor calidad que entra.<
 Script para descargar fotos, reels, historias y perfiles completos de Instagram en máxima calidad.<br>
 <i>Userscript to download Instagram photos, reels, stories and whole profiles in the highest quality.</i><br><br>
 <code>Tampermonkey</code> · <a href="https://raw.githubusercontent.com/MKLovecraft/ig-archivo/main/ig-archivo.user.js"><b>Instalar · Install</b></a>
+</td>
+</tr>
+<tr>
+<td align="center"><a href="https://github.com/MKLovecraft/tk-archivo"><img src="img/tk-archivo.png" width="64" alt="TK Archivo"></a></td>
+<td>
+<h3><a href="https://github.com/MKLovecraft/tk-archivo">TK Archivo</a></h3>
+Script para descargar videos de TikTok en calidad original, también desde las miniaturas de un perfil.<br>
+<i>Userscript to download TikTok videos in original quality, also from profile thumbnails.</i><br><br>
+<code>Tampermonkey</code> · <a href="https://raw.githubusercontent.com/MKLovecraft/tk-archivo/main/tk-archivo.user.js"><b>Instalar · Install</b></a> · <a href="https://greasyfork.org/en/scripts/612692-tk-archivo-tiktok-en-calidad-original">Greasy Fork</a>
+</td>
+</tr>
+<tr>
+<td align="center"><a href="https://github.com/MKLovecraft/x-archivo"><img src="img/x-archivo.png" width="64" alt="X Archivo"></a></td>
+<td>
+<h3><a href="https://github.com/MKLovecraft/x-archivo">X Archivo</a></h3>
+Script para descargar fotos, videos y GIF de X (Twitter) con un clic, en la mejor calidad que ofrece X.<br>
+<i>Userscript to download photos, videos and GIFs from X (Twitter) in one click, in the best quality X offers.</i><br><br>
+<code>Tampermonkey</code> · <a href="https://raw.githubusercontent.com/MKLovecraft/x-archivo/main/x-archivo.user.js"><b>Instalar · Install</b></a> · <a href="https://greasyfork.org/en/scripts/612693-x-archivo-fotos-y-videos-de-x-twitter">Greasy Fork</a>
 </td>
 </tr>
 <tr>
