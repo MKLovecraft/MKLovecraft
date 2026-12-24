@@ -24,6 +24,15 @@ Corta clips de películas, series y videos en el cuadro exacto, y los deja listo
 </td>
 </tr>
 <tr>
+<td align="center"><a href="https://github.com/MKLovecraft/ReelScope"><img src="img/reelscope.png" width="64" alt="ReelScope"></a></td>
+<td>
+<h3><a href="https://github.com/MKLovecraft/ReelScope">ReelScope</a></h3>
+Muestra la resolución y la calidad de todos los videos de una carpeta, para ordenarlos o borrarlos en bloque.<br>
+<i>Shows the resolution and quality of every video in a folder, so you can sort or clean them up in bulk.</i><br><br>
+<code>Windows</code> · <a href="https://github.com/MKLovecraft/ReelScope/releases/latest"><b>Descargar · Download</b></a>
+</td>
+</tr>
+<tr>
 <td align="center"><a href="https://github.com/MKLovecraft/Gifuwa"><img src="img/gifuwa.png" width="64" alt="Gifuwa"></a></td>
 <td>
 <h3><a href="https://github.com/MKLovecraft/Gifuwa">Gifuwa ギフワ</a></h3>
